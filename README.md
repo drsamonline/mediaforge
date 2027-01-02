@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="mediaforge: Native GUI FFmpeg Media Studio (Audio Demux, Lossless Trim, Palette GIF, 2-Pass Crush)" width="100%">
+  <img src="assets/readme/card.svg" alt="mediaforge: FFmpeg media studio: audio demux, lossless trim, GIF, 2-pass compress" width="100%">
 </p>
 <!-- visual:end -->
 

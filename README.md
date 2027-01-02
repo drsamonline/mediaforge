@@ -10,6 +10,8 @@ Native GUI FFmpeg Media Studio (Audio Demux, Lossless Trim, Palette GIF, 2-Pass 
 
 [![licence](https://img.shields.io/badge/licence-MIT-blue)](LICENSE) [![rust](https://img.shields.io/badge/rust-2021-orange)](Cargo.toml) [![platform](https://img.shields.io/badge/platform-windows%2010%20%2F%2011%20%C2%B7%20linux-lightgrey)](#build) [![mode](https://img.shields.io/badge/mode-native%20GUI-informational)](#what-it-does)
 
+**Page:** https://drsamonline.github.io/mediaforge/
+
 ## What it does
 
 Drag-and-drop or `rfd` file-picker media workbench (also accepts `<file>` positional arg for OS "Open With") with live `ffprobe` metadata banner (Duration, Resolution, Audio Codec, Size) and 4 action tabs:

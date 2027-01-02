@@ -4,7 +4,7 @@
 **Language:** Rust 2021  
 **Mode:** **Native Desktop GUI** (`eframe`/`egui`)  
 **Targets:** Windows 10/11 & Linux  
-**Provenance:** Consolidates [`AUDIOSTRIP.md`](file:///G:/Users/Admin/Desktop/APPS/IDEAS/AUDIOSTRIP.md), [`VIDCLIP.md`](file:///G:/Users/Admin/Desktop/APPS/IDEAS/VIDCLIP.md), [`VID2GIF.md`](file:///G:/Users/Admin/Desktop/APPS/IDEAS/VID2GIF.md), and [`VIDCRUSH.md`](file:///G:/Users/Admin/Desktop/APPS/IDEAS/VIDCRUSH.md).  
+**Provenance:** Consolidates `AUDIOSTRIP.md`, `VIDCLIP.md`, `VID2GIF.md`, and `VIDCRUSH.md`.  
 **Budgets:** Binary `< 5 MB` | Peak RAM `< 25 MB` (excluding child `ffmpeg`)
 
 ---

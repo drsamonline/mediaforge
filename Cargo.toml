@@ -7,6 +7,7 @@ license = "MIT"
 description = "Native GUI FFmpeg Media Studio (Audio Demux, Lossless Trim, Palette GIF, 2-Pass Crush)"
 
 [dependencies]
+egui-kit = { git = "https://github.com/drsamonline/egui-kit" }
 eframe = "0.29"
 rfd = "0.15"
 
